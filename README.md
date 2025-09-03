@@ -7,3 +7,14 @@ Olá! Meu nome é **Luiza**, nasci dia 08/04/2008, tennho 17 anos, sou de Limeir
 - [Logica de Programação](https://www.codeblocks.org/)
 - HTML
 - Banco de Dados 
+
+
+## Meu Primeiro Programa 
+
+```c
+#include<stdio.h>
+int main(){
+    printf("Olá, Mundo!");
+
+    return 0;
+}
